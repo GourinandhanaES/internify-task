@@ -74,7 +74,7 @@ export default function DomainCard({ domain, onContinue, featured = false }) {
 
             <button
                 onClick={handleContinue}
-                className="mt-6 w-full border border-gray-200 text-blue-500 font-semibold text-sm py-2.5 rounded-xl bg-white transition-all duration-200 group-hover:bg-white group-hover:border-white group-hover:text-blue-600 group-hover:shadow-[5px_5px_0px_#000] group-hover:border-black group-hover:text-black group-hover:translate-x-[1px] group-hover:translate-y-[1px] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none cursor-pointer"
+                className="mt-6 w-full border border-gray-200 text-blue-500 font-semibold text-sm py-2.5 rounded-xl bg-white transition-all duration-200 group-hover:bg-white group-hover:shadow-[5px_5px_0px_#000] group-hover:border-black group-hover:text-black group-hover:translate-x-[1px] group-hover:translate-y-[1px] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none cursor-pointer"
             >
                 Continue →
             </button>

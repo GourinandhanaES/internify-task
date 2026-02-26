@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 
-const BASE_URL = 'https://prod.internify.cloud/api/internships';
+// const BASE_URL = 'https://prod.internify.cloud/api/internships';
+const BASE_URL = '/api/internships';
 
 export function useInternships(streamId) {
     const [internships, setInternships] = useState([]);

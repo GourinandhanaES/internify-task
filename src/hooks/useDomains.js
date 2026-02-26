@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 
-const API_URL = 'https://prod.internify.cloud/api/domains';
+// const API_URL = 'https://prod.internify.cloud/api/domains';
+const API_URL = '/api/domains';
 
 export function useDomains() {
     const [domains, setDomains] = useState([]);
