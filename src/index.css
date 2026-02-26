@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        background-color: #ffffff;
+        color: #0f172a;
+    }
+}
+
+.hero-grid-bg {
+    background-color: #ffffff;
+    background-image:
+        linear-gradient(to right, rgba(229,231,235,0.4) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(229,231,235,0.4) 1px, transparent 1px);
+    background-size: 96px 96px;
+}
+
+.dashed-underline {
+    text-decoration: underline;
+    text-decoration-style: dashed;
+    text-decoration-color: #91b0f3;
+    text-underline-offset: 7px;
+    text-decoration-thickness: 5px;
+}
